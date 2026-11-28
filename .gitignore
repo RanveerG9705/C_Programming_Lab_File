@@ -1,0 +1,53 @@
+# Compiled C executables
+/add_digits
+/add_tow_complex
+/addtwonumb
+/addtwonumswithoutthird
+/armstrong
+/binar
+/binary
+/bank_application
+/binary_search
+/calculator
+/check_leap_yea
+/check_matrix
+/check_number_evenorodd
+/check_vowel
+/chnage_case
+/copy_contnet
+/display_information
+/evenorodd
+/fibonnaci_series
+/find_factorial
+/hcf_and_lcm
+/hello
+/largestandsmallest
+/linear_search
+/matrix_addition
+/matrix_multiplication
+/palandrome
+/pass_structure
+/positive_or_negative
+/prime
+/print_diamond
+/print_elements
+/print_pascal
+/print_prime
+/read_and_write
+/recursive
+/repetedlyaddtwonumb
+/reversenumber
+/searching
+/sort_names
+/sum_of_n_number
+/swaptwonumbs
+/swaptwonumbswithoutthird
+
+# Temporary files
+/tempCodeRunnerFile.c
+
+# Object files
+*.o
+
+# Build directory
+build/
